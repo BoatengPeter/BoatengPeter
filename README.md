@@ -84,10 +84,10 @@ I'm a **Software Engineer** passionate about designing and building **scalable, 
 ## 🏗️ What I'm Focused On
 
 ```text
-🔐 Security-first architecture      ████████████████████  100%
-⚙️ Scalable backend systems          ███████████████████░  95%
-🦀 Rust development                   ██████████████░░░░░░  70%
-📱 Cross-platform mobile apps         ████████████████░░░░  80%
+🔐 Security-first architecture
+⚙️ Scalable backend systems
+🦀 Rust development
+📱 Cross-platform mobile apps
 ```
 
 ---
