@@ -4,7 +4,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=650&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Boateng+Peter;Software+Engineer+%7C+Building+Secure+Systems)](https://git.io/typing-svg)
 
 <p>
-  <a href="mailto:boatengkonadupeter@gmail.com">
+  <a href="mailto:boatengpeter@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>&nbsp;
   <a href="https://github.com/BoatengPeter">
@@ -24,7 +24,7 @@ I'm a **Software Engineer** passionate about designing and building **scalable, 
 - 🔭 I'm currently **open to new opportunities** — let's build something great together
 - 🦀 I'm a **Rust developer** — building for systems-level performance and safety
 - 💬 Ask me about **system design, backend architecture, and secure software development**
-- 📫 Reach me at **boatengkonadupeter@gmail.com**
+- 📫 Reach me at **boatengpeter@gmail.com**
 - ⚡ Fun fact: I write code like I'm being watched by a security auditor — even when I'm not 🔒
 
 ---
@@ -98,7 +98,7 @@ I'm a **Software Engineer** passionate about designing and building **scalable, 
 
 If you're looking for a software engineer who treats **security** as a core requirement — not a checkbox — let's talk.
 
-📧 **boatengkonadupeter@gmail.com**
+📧 **boatengpeter@gmail.com**
 
 <br>
 
