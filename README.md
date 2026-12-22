@@ -22,7 +22,7 @@
 I'm a **Software Engineer** passionate about designing and building **scalable, secure systems** that stand up to real-world demands. I care deeply about writing clean, maintainable code and engineering solutions where **security isn't an afterthought — it's the foundation**.
 
 - 🔭 I'm currently **open to new opportunities** — let's build something great together
-- 🌱 I'm currently deepening my expertise in **Rust** — exploring systems-level performance and safety
+- 🦀 I'm a **Rust developer** — building for systems-level performance and safety
 - 💬 Ask me about **system design, backend architecture, and secure software development**
 - 📫 Reach me at **boatengkonadupeter@gmail.com**
 - ⚡ Fun fact: I write code like I'm being watched by a security auditor — even when I'm not 🔒
@@ -86,7 +86,7 @@ I'm a **Software Engineer** passionate about designing and building **scalable, 
 ```text
 🔐 Security-first architecture      ████████████████████  100%
 ⚙️ Scalable backend systems          ███████████████████░  95%
-🦀 Learning Rust                      ██████████████░░░░░░  70%
+🦀 Rust development                   ██████████████░░░░░░  70%
 📱 Cross-platform mobile apps         ████████████████░░░░  80%
 ```
 
